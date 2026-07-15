@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training outputs
+*.ckpt
+*.pth
+*.pt
+checkpoints/
+runs/
+logs/
+lightning_logs/
+
+# Generated dataset intermediates and caches
+wmt16/.cache/
+wmt16_cut/
+wmt16/*_src.cut.txt
+wmt16/*_trg.cut.txt
+wmt16/train_l
+
+# Downloaded archives
+*.tar.gz
+*.zip
+*.7z
+
+# Test / coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+

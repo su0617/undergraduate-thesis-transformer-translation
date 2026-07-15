@@ -1,0 +1,13 @@
+matplotlib
+nltk
+numpy
+pandas
+sacremoses
+scikit-learn
+subword-nmt
+tensorboard
+torch
+tqdm
+fastBPE
+jupyterlab
+
